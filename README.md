@@ -1,5 +1,5 @@
 # Kora
-# Imprenta y Papelería El Folio · Caso 18
+## Imprenta y Papelería El Folio · Caso 18
 
 **Proceso automatizado:** cada pedido que llega por correo con un PDF adjunto se cotiza solo, según cuántas páginas van a color y cuántas en blanco y negro (el cliente las indica por rangos), el acabado y las copias. El cliente recibe la cotización en PDF y, cuando responde **CONFIRMO**, el trabajo pasa a la cola de impresión y el operador recibe el aviso con el archivo.
 

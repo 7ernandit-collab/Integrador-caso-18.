@@ -1,0 +1,4 @@
+pypdf==7.1.1
+fpdf2==2.9.0
+# Solo en Windows: zoneinfo necesita la base de zonas horarias (Linux/Actions ya la trae)
+tzdata==2026.6; sys_platform == "win32"
